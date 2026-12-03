@@ -4,32 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
-  server: 188.114.97.1
-  port: 443
+- name: 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
+  server: 172.67.131.125
+  port: 2083
   udp: true
   type: vless
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  uuid: f418674e-f518-4318-8ff9-e10000000046
   tls: true
-  servername: orc.a56.me
+  servername: smart-edge-424.arti98399-1905.workers.dev
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /sync
     headers:
-      Host: orc.a56.me
+      Host: smart-edge-424.arti98399-1905.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
 rules:
 - MATCH,PROXIES
