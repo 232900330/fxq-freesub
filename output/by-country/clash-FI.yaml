@@ -5,44 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaohe
-  server: 83.143.112.79
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
-    short-id: c9899c71959d69e4
-  servername: lesson10.schoolpizorbz.xyz
-  client-fingerprint: edge
-- name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: 45.144.234.157
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 45.144.234.157
-- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  server: 77.90.161.15
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  tls: true
-  servername: help-b8i3.saffronheath.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  server: fi3.nucu4ka.space
+  server: 144.31.119.115
   port: 4443
   udp: true
   type: vless
@@ -54,18 +17,44 @@ proxies:
     short-id: b6e0c5d0f2d5f45d
   servername: bobaibiba.site
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
-  server: 45.92.143.1
+- name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  server: 93.152.207.129
   port: 443
   udp: true
   type: vless
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+  uuid: a3b65e6f-da5e-408b-ad9a-e3f648e6ccec
   tls: true
   reality-opts:
-    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
-    short-id: 057e3af4c6596d4b
-  servername: 6ff5f9t.fi7.h1clayd.click
+    public-key: LPqRbhd020-u9Lm1VtknigsaXl9NDG8a9JMzIM-VTw8
+    short-id: c38562fdef3aacd2
+  servername: eb8169g.fi21.hopnode.icu
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7ca71fc7a469
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  server: 45.144.234.157
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  server: 77.90.161.15
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  tls: true
+  servername: help-b8i3.saffronheath.org
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,7 +64,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
   - 🇫🇮 芬兰 (Finland) 03 - xiaohe
   - 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -85,6 +73,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
   - 🇫🇮 芬兰 (Finland) 03 - xiaohe
   - 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
 rules:
 - MATCH,PROXIES
