@@ -5,15 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  server: 45.145.56.87
+  server: 45.145.56.134
   port: 443
   udp: true
   type: vless
-  uuid: 6ff8a124-831e-457f-b63b-1a87f82fe2cf
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
   tls: true
-  servername: de.omgcloud.ru
+  servername: de5.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
@@ -31,6 +31,19 @@ proxies:
   servername: betmenvpn.store
   client-fingerprint: firefox
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
+  server: 45.145.56.87
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6ff8a124-831e-457f-b63b-1a87f82fe2cf
+  tls: true
+  servername: de.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
   server: 45.145.56.45
   port: 443
   udp: true
@@ -43,7 +56,15 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
+- name: 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
+  server: 156.226.174.41
+  port: 8773
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t21.emnode.top
+  skip-cert-verify: true
+- name: 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
   server: 196.196.149.13
   port: 25661
   udp: true
@@ -65,6 +86,8 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -74,5 +97,7 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
 rules:
 - MATCH,PROXIES
