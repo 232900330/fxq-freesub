@@ -6,18 +6,18 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
   server: 217.30.10.44
-  port: 9076
+  port: 9006
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: S2zDyyPcmZN2h8EC
+  password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
   server: 217.30.10.44
-  port: 9041
+  port: 9071
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
+  password: mENfxTFQpRKKh4As
 - name: 🇵🇱 波兰 (Poland) 03 - xiaohe
   server: 45.194.66.177
   port: 443
@@ -28,21 +28,8 @@ proxies:
   tls: true
   servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
-  server: 82.22.41.62
-  port: 443
-  udp: true
-  type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
-    short-id: db6c5ea1b87e1f59
-  servername: usher.ttvnw.net
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
   server: 84.75.64.244
   port: 443
   udp: true
@@ -54,63 +41,54 @@ proxies:
     short-id: 3931b14844ada3ca
   servername: 619d4dt.pl12.safetunn.shop
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: 177.202.71.170
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  server: 144.31.171.20
   port: 443
   udp: true
   type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-  servername: plcdn-a1.msemse.ru
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
-  server: 144.31.171.12
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
-  server: 195.206.235.114
-  port: 443
+- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
+  server: 103.112.70.144
+  port: 32812
   udp: true
   type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
   tls: true
   reality-opts:
-    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
-    short-id: 5cbfeb6eeec6c9d0
-  servername: 85d9e9g.pl17.hopnode.icu
-  client-fingerprint: ''
+    public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
+    short-id: d43a51d6b0196f97
+  servername: pl2.jetstoreapp.ru
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: df97e0be0d84
-- name: 🇵🇱 波兰 (Poland) 09 - xiaohe
-  server: pl3.nihaoschool.space
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 0456b119-77f5-4262-9220-a4ce928de66a
-  sni: pl3.nihaoschool.space
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
+    grpc-service-name: 9d0812dacc59
+- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
   server: 151.115.101.137
   port: 443
   udp: true
   type: trojan
   password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
   sni: static.24ip.me
-  skip-cert-verify: false
+  skip-cert-verify: true
+- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
+  server: 84.75.64.210
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+  servername: 95e489t.pl17.hopnode.icu
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -124,8 +102,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 06 - xiaohe
   - 🇵🇱 波兰 (Poland) 07 - xiaohe
   - 🇵🇱 波兰 (Poland) 08 - xiaohe
-  - 🇵🇱 波兰 (Poland) 09 - xiaohe
-  - 🇵🇱 波兰 (Poland) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -139,7 +115,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 06 - xiaohe
   - 🇵🇱 波兰 (Poland) 07 - xiaohe
   - 🇵🇱 波兰 (Poland) 08 - xiaohe
-  - 🇵🇱 波兰 (Poland) 09 - xiaohe
-  - 🇵🇱 波兰 (Poland) 10 - xiaohe
 rules:
 - MATCH,PROXIES
