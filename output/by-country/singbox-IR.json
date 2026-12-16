@@ -5,22 +5,26 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
-      "server": "82.24.145.123",
+      "tag": "🇮🇷 IR 01 - xiaohe",
+      "server": "isiai-1-1-----1------1----1-1--2-3-2------2------2.kafsh-topakin.ir",
       "server_port": 443,
-      "uuid": "98ee4378-7ea1-4578-ba6d-c3bbe1d615bb",
+      "uuid": "a04e5114-689e-4666-a2e0-4ae2e494932e",
       "tls": {
         "enabled": true,
-        "server_name": "ac41bet.lt1.hopnode.icu",
+        "server_name": "www.techradar.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI",
-          "short_id": "392a64e80208ccbf"
+          "public_key": "9RpvfemALWZu1ezPXBZyqY9Waqv0lgRtXd0APFyUmn8",
+          "short_id": "aca3"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray"
       }
     },
     {
@@ -28,14 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe"
+        "🇮🇷 IR 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe"
+        "🇮🇷 IR 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
