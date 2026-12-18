@@ -12,14 +12,15 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 144.31.171.1
+  server: 144.31.171.20
   port: 443
   udp: true
   type: vless
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: ''

@@ -27,27 +27,25 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
-      "server": "185.86.145.118",
-      "server_port": 2053,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "server": "82.24.145.129",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "tls": {
         "enabled": true,
-        "server_name": "smallyak.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "ffde8dg.es21.yarrowly.pics",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Yqs9edYPQf-n9aL3XUk89Bi-1LmOb12n_xEKds6WXUY",
+          "short_id": "88c86fe6c5ac2b31"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/api/v2/events",
-        "headers": {
-          "Host": "smallyak.com"
-        }
+        "type": "grpc",
+        "service_name": "f281e9617e16"
       }
     },
     {
