@@ -23,7 +23,7 @@ proxies:
   port: 443
   udp: true
   type: vless
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
@@ -42,7 +42,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇱 波兰 (Poland) 05 - xiaohe
-  server: 84.20.4.84
+  server: 178.95.224.8
   port: 1270
   udp: true
   type: vmess
@@ -53,7 +53,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: 178.95.224.8
+  server: 84.20.4.84
   port: 1270
   udp: true
   type: vmess

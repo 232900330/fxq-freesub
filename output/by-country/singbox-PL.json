@@ -24,11 +24,14 @@
       "tag": "🇵🇱 波兰 (Poland) 03 - xiaohe",
       "server": "144.31.171.1",
       "server_port": 443,
-      "uuid": "aa3a0bcb-41e9-42cf-b083-b1fce7fc950f",
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
       "tls": {
         "enabled": true,
         "server_name": "pl2.omgcloud.ru",
-        "insecure": false
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
       },
       "transport": {
         "type": "grpc"
@@ -50,7 +53,7 @@
     {
       "type": "vmess",
       "tag": "🇵🇱 波兰 (Poland) 05 - xiaohe",
-      "server": "84.20.4.84",
+      "server": "178.95.224.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -63,7 +66,7 @@
     {
       "type": "vmess",
       "tag": "🇵🇱 波兰 (Poland) 06 - xiaohe",
-      "server": "178.95.224.8",
+      "server": "84.20.4.84",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
