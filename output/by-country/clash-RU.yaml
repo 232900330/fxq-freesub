@@ -12,14 +12,6 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  type: trojan
-  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: 84.75.64.108
   port: 443
   udp: true
@@ -32,6 +24,26 @@ proxies:
     short-id: 44c5c40fa91e2b97
   servername: bcd707t.es21.hopnode.icu
   client-fingerprint: ''
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  type: trojan
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 2.56.178.236
+  port: 443
+  udp: true
+  type: vless
+  uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
+  tls: true
+  reality-opts:
+    public-key: mlguasfrierTwG3SeIz6Jnn9FR78FxFEJI_3GGlxQQ4
+    short-id: c14c927f
+  servername: coveo.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -40,6 +52,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -48,5 +61,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
