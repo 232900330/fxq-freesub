@@ -23,9 +23,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: ''
 - name: 🇹🇲 TM 03 - xiaohe
-  server: 212.60.154.6
+  server: 212.60.154.15
   port: 11371
   udp: true
   type: vmess
@@ -47,7 +47,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇲 TM 05 - xiaohe
-  server: 212.60.154.15
+  server: 212.60.154.6
   port: 11371
   udp: true
   type: vmess
