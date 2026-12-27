@@ -4,8 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe",
+      "server": "136.176.125.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe",
       "server": "2.27.130.64",
       "server_port": 443,
       "uuid": "2a33b816-991a-4a10-8dd4-d570758dc484",
@@ -25,8 +38,25 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe",
+      "server": "89.44.193.52",
+      "server_port": 443,
+      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "zhongya.glnyhlgc.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/7788/secret"
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe",
       "server": "5.180.52.135",
       "server_port": 443,
       "uuid": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
@@ -51,7 +81,9 @@
       "outbounds": [
         "auto",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe"
       ]
     },
     {
@@ -59,7 +91,9 @@
       "tag": "auto",
       "outbounds": [
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaohe",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaohe",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
