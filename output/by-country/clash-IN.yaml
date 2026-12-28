@@ -36,27 +36,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇳 印度 (India) 04 - xiaohe
-  server: 155.117.141.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 05 - xiaohe
-  server: 217.217.250.170
+  server: 103.227.210.196
   port: 443
   udp: true
   type: vless
-  uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
+  uuid: 57baed4d-3d0b-450a-b146-593b7de22b72
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
-    short-id: 79ce32eef8138ae8
+    public-key: sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs
+    short-id: 8a3e55808583dedd
   servername: www.ubuntu.com
   client-fingerprint: chrome
 proxy-groups:
@@ -68,7 +57,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - xiaohe
   - 🇮🇳 印度 (India) 03 - xiaohe
   - 🇮🇳 印度 (India) 04 - xiaohe
-  - 🇮🇳 印度 (India) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -78,6 +66,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - xiaohe
   - 🇮🇳 印度 (India) 03 - xiaohe
   - 🇮🇳 印度 (India) 04 - xiaohe
-  - 🇮🇳 印度 (India) 05 - xiaohe
 rules:
 - MATCH,PROXIES
