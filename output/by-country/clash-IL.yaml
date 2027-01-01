@@ -16,7 +16,7 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇮🇱 以色列 (Israel) 02 - xiaohe
   server: 79.176.255.18
   port: 19999
@@ -25,13 +25,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇱 以色列 (Israel) 03 - xiaohe
-  server: 79.176.255.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇱 以色列 (Israel) 04 - xiaohe
   server: 79.176.255.6
   port: 11371
   udp: true
@@ -42,7 +35,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇱 以色列 (Israel) 05 - xiaohe
+- name: 🇮🇱 以色列 (Israel) 04 - xiaohe
   server: 79.176.255.15
   port: 11371
   udp: true
@@ -53,6 +46,13 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇱 以色列 (Israel) 05 - xiaohe
+  server: 79.176.255.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
