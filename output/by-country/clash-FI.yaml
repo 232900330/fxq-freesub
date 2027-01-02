@@ -16,7 +16,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: fi-outgress.cdn.msemse.ru
+  server: 144.31.150.14
   port: 443
   udp: true
   type: vless
