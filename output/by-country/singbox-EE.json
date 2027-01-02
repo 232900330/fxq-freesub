@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe",
-      "server": "158.173.197.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe",
       "server": "89.105.212.7",
       "server_port": 443,
       "uuid": "f05abbe5-07a0-423b-b80f-a68bafda56e0",
@@ -33,8 +25,49 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "hysteria2",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe",
+      "server": "141.0.187.113",
+      "server_port": 8443,
+      "password": "62850eab-7d07-4bba-a589-59a2007d67c9",
+      "tls": {
+        "enabled": true,
+        "server_name": "speedtestmark.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe",
+      "server": "141.0.187.113",
+      "server_port": 443,
+      "uuid": "04ba63b1-be37-4feb-b7b4-d1cba7b94e15",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "auth.wetkiss.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tmzm3LLGT2PtgDh-mUrJxVSaUKWOHsFLR66U1I8DDEM",
+          "short_id": "1cc933544e5a3344"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe",
+      "server": "158.173.197.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 05 - xiaohe",
       "server": "158.173.197.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -47,7 +80,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe",
       "server": "141.0.187.228",
       "server_port": 2083,
       "uuid": "71b9b927-f2bd-4443-bd61-85518410be69",
@@ -66,6 +99,26 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 07 - xiaohe",
+      "server": "2.27.243.120",
+      "server_port": 443,
+      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
+      "tls": {
+        "enabled": true,
+        "server_name": "germanyhetz.onlineblog.ir",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -73,7 +126,10 @@
         "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe",
         "🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe",
         "🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe",
-        "🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe"
+        "🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe",
+        "🇪🇪 爱沙尼亚 (Estonia) 05 - xiaohe",
+        "🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe",
+        "🇪🇪 爱沙尼亚 (Estonia) 07 - xiaohe"
       ]
     },
     {
@@ -83,7 +139,10 @@
         "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe",
         "🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe",
         "🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe",
-        "🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe"
+        "🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe",
+        "🇪🇪 爱沙尼亚 (Estonia) 05 - xiaohe",
+        "🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe",
+        "🇪🇪 爱沙尼亚 (Estonia) 07 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
